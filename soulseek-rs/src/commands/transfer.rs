@@ -750,6 +750,7 @@ mod tests {
         files: Vec<File>,
     ) -> SearchResult {
         SearchResult {
+            locked_files: Vec::new(),
             token: 1,
             files,
             slots,
